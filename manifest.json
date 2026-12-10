@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "name": "Quick Copy Email",
+  "version": "1.0.0",
+  "description": "Adiciona um botão de cópia rápida ao lado dos endereços de e-mail nas mensagens, no painel Editar contacto e no Livro de endereços.",
+  "author": "Thierrew",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "quick-copy-email@thierrew.addons",
+      "strict_min_version": "115.0",
+      "strict_max_version": "161.*"
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "experiment_apis": {
+    "contactCopyBtn": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["contactCopyBtn"]],
+        "script": "implementation.js"
+      }
+    }
+  }
+}

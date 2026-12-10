@@ -1,0 +1,14 @@
+[
+  {
+    "namespace": "contactCopyBtn",
+    "functions": [
+      {
+        "name": "init",
+        "type": "function",
+        "description": "Injeta o botão de copiar no painel de contacto",
+        "async": true,
+        "parameters": []
+      }
+    ]
+  }
+]

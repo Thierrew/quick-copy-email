@@ -1,0 +1,1 @@
+browser.contactCopyBtn.init();
